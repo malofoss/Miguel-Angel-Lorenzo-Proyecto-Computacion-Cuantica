@@ -1,0 +1,6 @@
+bits,qubits,ruido,shots,aciertos,segundos,clave_correcta
+3,9,no,100,48,3.54,True
+3,9,sí,100,41,3.63,True
+4,12,no,30,19,131.84,True
+4,12,sí,10,2,40.95,False
+4,12,sí,30,7,132.58,True
